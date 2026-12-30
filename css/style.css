@@ -1,7 +1,7 @@
 /* ===================================================================
    ESSAM HASHEM — PORTFOLIO
-   Design system: see DESIGN.md (single accent, hairline borders,
-   no gradients or glows, generous spacing). Bilingual AR/EN, RTL/LTR,
+   Design system: see DESIGN.md (gold-on-black identity, ivory-and-gold
+   light variant, hairline borders, generous spacing). Bilingual AR/EN, RTL/LTR,
    light/dark.
    =================================================================== */
 
@@ -9,43 +9,45 @@
    1. TOKENS
    ------------------------------------------------------------------- */
 :root {
-  /* Light (default for visitors) */
-  --bg-primary: #FFFFFF;
-  --bg-secondary: #F5F5F7;
-  --bg-card: #FFFFFF;
-  --bg-card-hover: #F5F5F7;
-  --bg-card-subtle: #FAFAFA;
-  --border-color: rgba(0, 0, 0, 0.10);
-  --border-color-hover: rgba(0, 0, 0, 0.26);
-  --border-glow: rgba(0, 0, 0, 0.10);
+  /* Light: ivory and gold */
+  --bg-primary: #FBF7EE;
+  --bg-secondary: #F4EBD9;
+  --bg-card: #FFFDF8;
+  --bg-card-hover: #F8F1E2;
+  --bg-card-subtle: #FDF9F1;
+  --border-color: rgba(122, 94, 20, 0.18);
+  --border-color-hover: rgba(122, 94, 20, 0.42);
+  --border-glow: rgba(184, 145, 42, 0.35);
 
-  --electric-blue: #0071E3;
-  --electric-blue-hover: #0077ED;
-  --cyan-accent: #0071E3;
-  --cyan-accent-soft: rgba(0, 113, 227, 0.08);
-  --blue-soft: rgba(0, 113, 227, 0.07);
-  --gradient-accent: linear-gradient(#0071E3, #0071E3);
-  --gradient-card: linear-gradient(#FFFFFF, #FFFFFF);
+  /* Accent tokens keep their legacy names; values are now gold. */
+  --electric-blue: #9A7B1E;
+  --electric-blue-hover: #7E6414;
+  --cyan-accent: #9A7B1E;
+  --cyan-accent-soft: rgba(184, 145, 42, 0.12);
+  --blue-soft: rgba(184, 145, 42, 0.10);
+  --gradient-accent: linear-gradient(135deg, #C9A227, #9A7B1E);
+  --gradient-card: linear-gradient(#FFFDF8, #FFFDF8);
   --gradient-glow: linear-gradient(transparent, transparent);
+  --on-accent: #1A1408;
 
-  --text-primary: #1D1D1F;
-  --text-secondary: #424245;
-  --text-muted: #6E6E73;
-  --text-dim: #86868B;
-  --text-accent: #0071E3;
+  --text-primary: #211A0D;
+  --text-secondary: #453B26;
+  --text-muted: #6E6046;
+  --text-dim: #8A7B5C;
+  --text-accent: #8A6D1A;
 
-  --whatsapp-green: #0071E3;
-  --whatsapp-green-hover: #0077ED;
-  --linkedin-blue: #0071E3;
-  --snapchat-yellow: #0071E3;
-  --linkaaty-purple: #0071E3;
+  --whatsapp-green: #9A7B1E;
+  --whatsapp-green-hover: #7E6414;
+  --linkedin-blue: #9A7B1E;
+  --snapchat-yellow: #9A7B1E;
+  --linkaaty-purple: #9A7B1E;
 
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
   --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.06);
   --shadow-lg: 0 18px 48px rgba(0, 0, 0, 0.12);
   --shadow-glow: 0 0 0 rgba(0, 0, 0, 0);
-  --glass-bg: rgba(255, 255, 255, 0.72);
-  --glass-border: rgba(0, 0, 0, 0.08);
+  --glass-bg: rgba(251, 247, 238, 0.85);
+  --glass-border: rgba(122, 94, 20, 0.16);
 
   --font-main: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-heading: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -72,41 +74,43 @@
 }
 
 [data-theme="dark"] {
-  --bg-primary: #1B3054;
-  --bg-secondary: #22395F;
-  --bg-card: #2A4470;
-  --bg-card-hover: #355288;
-  --bg-card-subtle: #253D66;
-  --border-color: rgba(148, 163, 184, 0.30);
-  --border-color-hover: rgba(255, 255, 255, 0.32);
-  --border-glow: rgba(255, 255, 255, 0.12);
+  /* Dark (default): gold on black */
+  --bg-primary: #050505;
+  --bg-secondary: #0B0A08;
+  --bg-card: #12100C;
+  --bg-card-hover: #1A1710;
+  --bg-card-subtle: #0E0D0A;
+  --border-color: rgba(212, 175, 55, 0.22);
+  --border-color-hover: rgba(212, 175, 55, 0.55);
+  --border-glow: rgba(212, 175, 55, 0.40);
 
-  --electric-blue: #0A84FF;
-  --electric-blue-hover: #409CFF;
-  --cyan-accent: #2997FF;
-  --cyan-accent-soft: rgba(10, 132, 255, 0.12);
-  --blue-soft: rgba(10, 132, 255, 0.12);
-  --gradient-accent: linear-gradient(#0A84FF, #0A84FF);
-  --gradient-card: linear-gradient(#2A4470, #2A4470);
+  --electric-blue: #D4AF37;
+  --electric-blue-hover: #E6C65C;
+  --cyan-accent: #E6C65C;
+  --cyan-accent-soft: rgba(212, 175, 55, 0.12);
+  --blue-soft: rgba(212, 175, 55, 0.10);
+  --gradient-accent: linear-gradient(135deg, #E6C65C, #B8912A);
+  --gradient-card: linear-gradient(#12100C, #12100C);
   --gradient-glow: linear-gradient(transparent, transparent);
+  --on-accent: #171204;
 
-  --text-primary: #F5F5F7;
-  --text-secondary: #C7C7CC;
-  --text-muted: #B3BAC7;
-  --text-dim: #A2A9B7;
-  --text-accent: #2997FF;
+  --text-primary: #F7F1E3;
+  --text-secondary: #D8CFBB;
+  --text-muted: #B3A888;
+  --text-dim: #948A6E;
+  --text-accent: #E6C65C;
 
-  --whatsapp-green: #0A84FF;
-  --whatsapp-green-hover: #409CFF;
-  --linkedin-blue: #0A84FF;
-  --snapchat-yellow: #0A84FF;
-  --linkaaty-purple: #0A84FF;
+  --whatsapp-green: #D4AF37;
+  --whatsapp-green-hover: #E6C65C;
+  --linkedin-blue: #D4AF37;
+  --snapchat-yellow: #D4AF37;
+  --linkaaty-purple: #D4AF37;
 
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
   --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.5);
   --shadow-lg: 0 18px 48px rgba(0, 0, 0, 0.6);
-  --glass-bg: rgba(27, 48, 84, 0.82);
-  --glass-border: rgba(255, 255, 255, 0.10);
+  --glass-bg: rgba(5, 5, 5, 0.85);
+  --glass-border: rgba(212, 175, 55, 0.20);
 }
 
 /* -------------------------------------------------------------------
@@ -1718,4 +1722,119 @@ h1, h2, h3, h4 {
   .sitt-btn-drive, .sitt-btn-email {
     grid-column: span 1;
   }
+}
+
+/* -------------------------------------------------------------------
+   15. GOLD IDENTITY OVERRIDES
+   Primary actions are gold with dark text for contrast in both themes.
+   ------------------------------------------------------------------- */
+::selection {
+  background: var(--electric-blue);
+  color: var(--on-accent);
+}
+
+.brand-monogram {
+  background: var(--gradient-accent);
+  color: var(--on-accent);
+}
+
+.nav-link.active,
+.mobile-nav-link.active {
+  color: var(--text-accent);
+}
+
+.lang-toggle-btn:hover, .theme-toggle-btn:hover {
+  color: var(--text-accent);
+  border-color: var(--border-glow);
+}
+
+.hero-card,
+.contact-box {
+  border-color: var(--border-glow);
+}
+
+.hero-avatar-frame {
+  border: 2px solid var(--electric-blue);
+  box-shadow: 0 0 0 5px var(--cyan-accent-soft);
+}
+
+.hero-name {
+  color: var(--text-accent);
+  background: var(--gradient-accent);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-specialty-badge,
+[data-theme="light"] .hero-specialty-badge {
+  background: var(--cyan-accent-soft);
+  color: var(--text-accent);
+  border-color: var(--border-glow);
+}
+
+.hero-badge-pill {
+  border-color: var(--border-color);
+}
+.hero-badge-pill svg {
+  color: var(--text-accent);
+}
+
+.section-tag {
+  color: var(--text-accent);
+  border-color: var(--border-glow);
+  background: var(--cyan-accent-soft);
+}
+
+.btn-whatsapp,
+.contact-btn-whatsapp,
+body .btn-banner {
+  background: var(--gradient-accent);
+  border-color: transparent;
+  color: var(--on-accent);
+}
+.btn-whatsapp:hover,
+.contact-btn-whatsapp:hover,
+body .btn-banner:hover {
+  background: var(--gradient-accent);
+  border-color: transparent;
+  color: var(--on-accent);
+  filter: brightness(1.07);
+}
+
+.skill-card-icon-box,
+.col-icon-box,
+.cred-icon-box {
+  background: var(--cyan-accent-soft);
+  color: var(--text-accent);
+}
+
+.exp-period-badge {
+  color: var(--text-accent);
+  border-color: var(--border-glow);
+  background: var(--cyan-accent-soft);
+}
+
+.exp-points-list li::before {
+  background: var(--electric-blue);
+}
+
+.sitt-logo-circle {
+  border: 2px solid var(--electric-blue);
+}
+
+.floating-back-to-top,
+.floating-back-to-top:hover {
+  background: var(--gradient-accent);
+  color: var(--on-accent);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(184, 145, 42, 0.45);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(184, 145, 42, 0.65);
+}
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.40);
 }

@@ -30,6 +30,178 @@
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="css/style.css?v=3">
+
+  <style>
+    /* ===== PREVIEW 3: original cards + standalone screen card + Linkaaty banner ===== */
+    .card-title-en {
+      font-family: var(--font-main);
+      font-size: 0.86em;
+      font-weight: 600;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+    .screen-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--border-radius);
+      padding: 18px 22px;
+      margin-bottom: 16px;
+    }
+    .screen-card-info { display: flex; align-items: center; gap: 12px; }
+    .screen-card .drive-link-row {
+      border-color: var(--border-color);
+      padding: 11px 16px;
+      min-width: 290px;
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+    #projects.section-padding { padding-bottom: 40px; }
+    .gallery-banner-section { padding-bottom: var(--section-y); }
+    .gallery-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+      background: var(--blue-soft);
+      border: 1px solid var(--border-color);
+      border-radius: var(--border-radius-lg);
+      padding: 30px 36px;
+    }
+    .gallery-banner-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+    .gallery-banner-desc {
+      font-family: var(--font-ar);
+      font-size: var(--fs-sm);
+      line-height: 1.8;
+      color: var(--text-muted);
+    }
+    .btn-banner {
+      flex: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 50px;
+      padding: 12px 28px;
+      background: var(--electric-blue);
+      border: 1px solid var(--electric-blue);
+      border-radius: var(--border-radius-pill);
+      color: #FFFFFF;
+      font-family: var(--font-ar);
+      font-size: var(--fs-sm);
+      font-weight: 700;
+      text-decoration: none;
+      transition: background-color var(--transition-fast), border-color var(--transition-fast);
+    }
+    .btn-banner:hover { background: var(--electric-blue-hover); border-color: var(--electric-blue-hover); color: #FFFFFF; }
+    @media (max-width: 720px) {
+      .screen-card { flex-direction: column; align-items: stretch; gap: 12px; padding: 18px; }
+      .screen-card .drive-link-row { min-width: 0; }
+      .gallery-banner { flex-direction: column; align-items: stretch; gap: 18px; text-align: center; padding: 26px 22px; }
+      .btn-banner { width: 100%; }
+    }
+
+    /* ===== PREVIEW 4: ست البيت Pro10 wide card ===== */
+    .projects-two-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      align-items: stretch;
+    }
+    .sitt-wide {
+      margin-top: 16px;
+      padding: 32px 34px;
+      text-align: right;
+    }
+    .sitt-wide-grid {
+      display: grid;
+      grid-template-columns: 400px 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+    .sitt-wide .sitt-logo-wrapper { margin: 0 0 16px 0; display: inline-block; }
+    .sitt-brand-row { margin-bottom: 14px; }
+    .sitt-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 14px;
+      border-radius: var(--border-radius-pill);
+      background: var(--cyan-accent-soft);
+      border: 1px solid var(--border-color);
+      font-family: var(--font-ar);
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--text-accent);
+    }
+    .sitt-brand span { font-family: var(--font-main); letter-spacing: 0.02em; }
+    .sitt-wide-info .col-card-title {
+      font-size: 1.3rem;
+      line-height: 1.5;
+      margin-bottom: 8px;
+    }
+    .sitt-wide-sub {
+      font-size: var(--fs-sm);
+      color: var(--text-accent);
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    .sitt-wide-info .sitt-card-desc { margin-bottom: 0; font-size: var(--fs-sm); }
+    .sitt-roles-title {
+      font-size: var(--fs-sm);
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.7;
+      margin-bottom: 14px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-color);
+    }
+    .sitt-roles-list { display: flex; flex-direction: column; gap: 12px; }
+    .sitt-roles-list li {
+      font-size: var(--fs-sm);
+      line-height: 1.8;
+      color: var(--text-muted);
+    }
+    .sitt-roles-list strong { color: var(--text-primary); font-weight: 700; }
+    .sitt-data {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-top: 24px;
+      padding: 13px 15px;
+      background: var(--bg-card-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: var(--border-radius-sm);
+      font-size: var(--fs-sm);
+      line-height: 1.75;
+      color: var(--text-muted);
+    }
+    .sitt-data svg { flex: none; margin-top: 5px; color: var(--text-accent); }
+    .sitt-data p { margin: 0; }
+    .sitt-links-row {
+      grid-template-columns: repeat(4, 1fr);
+      margin-top: 20px;
+    }
+    .sitt-links-row .sitt-btn-drive { grid-column: auto; }
+    .sitt-links-row .sitt-btn-email { grid-column: auto; }
+    @media (max-width: 900px) {
+      .projects-two-grid { grid-template-columns: 1fr; }
+      .sitt-wide { padding: 24px 20px; }
+      .sitt-wide-grid { grid-template-columns: 1fr; gap: 24px; }
+      .sitt-links-row { grid-template-columns: 1fr 1fr; }
+      .sitt-links-row .sitt-btn-bot { grid-column: 1 / -1; }
+      .sitt-links-row .sitt-btn-email { grid-column: 1 / -1; }
+    }
+  </style>
 </head>
 <body>
 
@@ -480,278 +652,304 @@
          =================================================================== -->
     <section class="section-padding" id="projects">
       <div class="container">
-        
+
         <!-- Section Header -->
         <div class="section-header reveal-fade-up">
           <div class="section-tag">
             <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
-            <span data-i18n="projects_tag">معرض الأعمال</span>
+            <span>معرض الأعمال</span>
           </div>
-          <h2 class="section-title" data-i18n="projects_title">المشاريع ومعرض الأعمال</h2>
-          <p class="section-lead-text" data-i18n="projects_desc">
+          <h2 class="section-title">المشاريع ومعرض الأعمال</h2>
+          <p class="section-lead-text">
             أعمال منفذة تشمل تصاميم المنتجات، المحتوى المرئي، والحملات التسويقية، وأنظمة الأتمتة التشغيلية.
           </p>
         </div>
 
-        <!-- 3 Main Columns Grid -->
-        <div class="projects-three-col-grid reveal-fade-up">
-
-          <!-- COLUMN 1: Previous Client Designs -->
-          <div class="projects-column-card">
-            <div class="col-card-header">
+        <!-- كارت لوحده: تصاميم عُرضت على شاشات العملاء -->
+        <div class="reveal-fade-up">
+          <div class="screen-card">
+            <div class="screen-card-info">
               <div class="col-icon-box">
-                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
               </div>
               <div>
-                <h3 class="col-card-title" data-i18n="col1_title">تصاميم سابقة لعملاء</h3>
-                <p class="col-card-subtitle" data-i18n="col1_desc">كتالوجات وتصاميم وهوية تجارية لقطاعات متعددة</p>
+                <h3 class="col-card-title">تصاميم عُرضت على شاشات العملاء</h3>
+                <p class="col-card-subtitle">فيديوهات وأعمال بصرية عُرضت على شاشات العرض لدى العملاء</p>
               </div>
             </div>
-
-            <div class="drive-links-list">
-              <a href="https://drive.google.com/drive/folders/1TRaRJ4rIzIMiy-2qQGFlLHTTaSHsbmDH" target="_blank" rel="noopener noreferrer" class="drive-link-row">
-                <div class="link-name-wrap">
-                  <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
-                  <span class="drive-link-text" data-i18n="p_c1_1">منتجات كينج جروب (King Group)</span>
-                </div>
-                <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </a>
-
-              <a href="https://drive.google.com/drive/folders/13yBUjteghsFlAM1bztZ-mgE5ptQC_8bP" target="_blank" rel="noopener noreferrer" class="drive-link-row">
-                <div class="link-name-wrap">
-                  <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
-                  <span class="drive-link-text" data-i18n="p_c1_2">منتجات فضة وأحجار كريمة (Black Stone)</span>
-                </div>
-                <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </a>
-
-              <a href="https://drive.google.com/drive/folders/1KEit-Efhg9N8gUJK-OhgHo6UKlXrRdd2" target="_blank" rel="noopener noreferrer" class="drive-link-row">
-                <div class="link-name-wrap">
-                  <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
-                  <span class="drive-link-text" data-i18n="p_c1_3">منتجات عناية بالبشرة (حور بيوتي)</span>
-                </div>
-                <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </a>
-
-              <a href="https://drive.google.com/drive/folders/1iMkaNUvywyVXmo0xsE_sLE25v2m6wIW0" target="_blank" rel="noopener noreferrer" class="drive-link-row">
-                <div class="link-name-wrap">
-                  <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
-                  <span class="drive-link-text" data-i18n="p_c1_4">أحذية وشنط (Shoes & Bags)</span>
-                </div>
-                <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </a>
-
-              <a href="https://drive.google.com/drive/folders/1_1VR03D_024TpNGM41CDY0cW-wtIShrP" target="_blank" rel="noopener noreferrer" class="drive-link-row">
-                <div class="link-name-wrap">
-                  <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
-                  <span class="drive-link-text" data-i18n="p_c1_5">منتجات غذائية (Food Products)</span>
-                </div>
-                <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </a>
-
-              <a href="https://drive.google.com/drive/folders/1eBUgsoqXji11aJnsXOC6hgc4-HN2zQeb" target="_blank" rel="noopener noreferrer" class="drive-link-row">
-                <div class="link-name-wrap">
-                  <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
-                  <span class="drive-link-text" data-i18n="p_c1_6">إي تاس إنترناشيونال (ITas International)</span>
-                </div>
-                <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </a>
-            </div>
+            <a href="https://drive.google.com/drive/folders/1DzIvwspcmejAEEookkFcIIFgY_Agzrlz" target="_blank" rel="noopener noreferrer" class="drive-link-row">
+                            <div class="link-name-wrap">
+                              <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+                              <span class="drive-link-text">استعراض التصاميم على Drive</span>
+                            </div>
+                            <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                          </a>
           </div>
+        </div>
 
-          <!-- COLUMN 2: Social Media, Video & Displays -->
+        <!-- الكروت الثلاثة زي الأول -->
+        <div class="projects-two-grid reveal-fade-up">
+
+          <!-- تصاميم سابقة لعملاء -->
           <div class="projects-column-card">
-            <div class="col-card-header">
-              <div class="col-icon-box">
-                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
-              </div>
-              <div>
-                <h3 class="col-card-title" data-i18n="col2_title">سوشيال ميديا وكليب وأعمال الشاشات</h3>
-                <p class="col-card-subtitle" data-i18n="col2_desc">إنتاج مرئي، إعلانات، موشن جرافيك، وعروض الشاشات</p>
-              </div>
-            </div>
+                      <div class="col-card-header">
+                        <div class="col-icon-box">
+                          <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        </div>
+                        <div>
+                          <h3 class="col-card-title" data-i18n="col1_title">تصاميم سابقة لعملاء</h3>
+                          <p class="col-card-subtitle" data-i18n="col1_desc">كتالوجات وتصاميم وهوية تجارية لقطاعات متعددة</p>
+                        </div>
+                      </div>
 
-            <div class="drive-links-list drive-links-scrollable">
-              <a href="https://drive.google.com/drive/folders/1DzIvwspcmejAEEookkFcIIFgY_Agzrlz" target="_blank" rel="noopener noreferrer" class="drive-link-row">
-                <div class="link-name-wrap">
-                  <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
-                  <span class="drive-link-text" data-i18n="p_c2_1">أعمال منفذة ومعروضة على شاشات</span>
-                </div>
-                <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </a>
+                      <div class="drive-links-list">
+                        <a href="https://drive.google.com/drive/folders/1TRaRJ4rIzIMiy-2qQGFlLHTTaSHsbmDH" target="_blank" rel="noopener noreferrer" class="drive-link-row">
+                          <div class="link-name-wrap">
+                            <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+                            <span class="drive-link-text" data-i18n="p_c1_1">منتجات كينج جروب (King Group)</span>
+                          </div>
+                          <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
 
-              <a href="https://drive.google.com/drive/folders/1GSt8LO3epMTZSEe21pancNqOMEZAB-_n" target="_blank" rel="noopener noreferrer" class="drive-link-row">
-                <div class="link-name-wrap">
-                  <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
-                  <span class="drive-link-text" data-i18n="p_c2_2">كتالوجات منتجات (Catalog)</span>
-                </div>
-                <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </a>
+                        <a href="https://drive.google.com/drive/folders/13yBUjteghsFlAM1bztZ-mgE5ptQC_8bP" target="_blank" rel="noopener noreferrer" class="drive-link-row">
+                          <div class="link-name-wrap">
+                            <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+                            <span class="drive-link-text" data-i18n="p_c1_2">منتجات فضة وأحجار كريمة (Black Stone)</span>
+                          </div>
+                          <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
 
-              <a href="https://drive.google.com/drive/folders/1Pryd0CIJAere8SAyExp6hFVaPKcXkWzu" target="_blank" rel="noopener noreferrer" class="drive-link-row">
-                <div class="link-name-wrap">
-                  <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
-                  <span class="drive-link-text" data-i18n="p_c2_3">حملات إعلانية (Advertising Campaign)</span>
-                </div>
-                <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </a>
+                        <a href="https://drive.google.com/drive/folders/1KEit-Efhg9N8gUJK-OhgHo6UKlXrRdd2" target="_blank" rel="noopener noreferrer" class="drive-link-row">
+                          <div class="link-name-wrap">
+                            <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+                            <span class="drive-link-text" data-i18n="p_c1_3">منتجات عناية بالبشرة (حور بيوتي)</span>
+                          </div>
+                          <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
 
-              <a href="https://drive.google.com/drive/folders/1QAGpmyoZ-xYj3bQ5IUgyPHCb-5_EsCn8" target="_blank" rel="noopener noreferrer" class="drive-link-row">
-                <div class="link-name-wrap">
-                  <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
-                  <span class="drive-link-text" data-i18n="p_c2_4">عروض تقديمية (Presentations)</span>
-                </div>
-                <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </a>
+                        <a href="https://drive.google.com/drive/folders/1iMkaNUvywyVXmo0xsE_sLE25v2m6wIW0" target="_blank" rel="noopener noreferrer" class="drive-link-row">
+                          <div class="link-name-wrap">
+                            <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+                            <span class="drive-link-text" data-i18n="p_c1_4">أحذية وشنط (Shoes & Bags)</span>
+                          </div>
+                          <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
 
-              <a href="https://drive.google.com/drive/folders/1dK2y0SZ8n4rhZ-qS6Rk-XCdDHBx2E8Cd" target="_blank" rel="noopener noreferrer" class="drive-link-row">
-                <div class="link-name-wrap">
-                  <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
-                  <span class="drive-link-text" data-i18n="p_c2_5">محتوى قناة يوتيوب (YouTube Content)</span>
-                </div>
-                <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </a>
+                        <a href="https://drive.google.com/drive/folders/1_1VR03D_024TpNGM41CDY0cW-wtIShrP" target="_blank" rel="noopener noreferrer" class="drive-link-row">
+                          <div class="link-name-wrap">
+                            <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+                            <span class="drive-link-text" data-i18n="p_c1_5">منتجات غذائية (Food Products)</span>
+                          </div>
+                          <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
 
-              <a href="https://drive.google.com/drive/folders/1nZo2y5BFHT1ZkVO_yClO1H1n5--Zp6eo" target="_blank" rel="noopener noreferrer" class="drive-link-row">
-                <div class="link-name-wrap">
-                  <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
-                  <span class="drive-link-text" data-i18n="p_c2_6">كرتون وموشن جرافيك (Cartoon)</span>
-                </div>
-                <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </a>
+                        <a href="https://drive.google.com/drive/folders/1eBUgsoqXji11aJnsXOC6hgc4-HN2zQeb" target="_blank" rel="noopener noreferrer" class="drive-link-row">
+                          <div class="link-name-wrap">
+                            <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+                            <span class="drive-link-text" data-i18n="p_c1_6">إي تاس إنترناشيونال (ITas International)</span>
+                          </div>
+                          <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
+                      </div>
+                    </div>
 
-              <a href="https://drive.google.com/drive/folders/12Xe860HnuFM1YCiccZfSXQrDY283WdcL" target="_blank" rel="noopener noreferrer" class="drive-link-row">
-                <div class="link-name-wrap">
-                  <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
-                  <span class="drive-link-text" data-i18n="p_c2_7">انترو وهوية قناة ست البيت</span>
-                </div>
-                <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </a>
+          <!-- سوشيال ميديا وكليب -->
+          <div class="projects-column-card">
+                      <div class="col-card-header">
+                        <div class="col-icon-box">
+                          <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+                        </div>
+                        <div>
+                          <h3 class="col-card-title">سوشيال ميديا وكليب <span class="card-title-en">/ Social Media &amp; Clip</span></h3>
+                          <p class="col-card-subtitle">إنتاج مرئي، إعلانات، وموشن جرافيك</p>
+                        </div>
+                      </div>
 
-              <a href="https://drive.google.com/drive/folders/1d-Ce5aHexXCm62smFxg78NPO_7XtAmdT" target="_blank" rel="noopener noreferrer" class="drive-link-row">
-                <div class="link-name-wrap">
-                  <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
-                  <span class="drive-link-text" data-i18n="p_c2_8">إعلانات تأجير سيارات (Rent a Car)</span>
-                </div>
-                <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </a>
-
-              <a href="https://drive.google.com/drive/folders/1PEmG8rqjAz2aeY4aF-c6C7eMOfaqbLhA" target="_blank" rel="noopener noreferrer" class="drive-link-row">
-                <div class="link-name-wrap">
-                  <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
-                  <span class="drive-link-text" data-i18n="p_c2_9">دريم سات (Dream Sat)</span>
-                </div>
-                <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </a>
-
-              <a href="https://drive.google.com/drive/folders/1LLyTeujOBPSyxGBFt2k1o9k9jgFpcufL" target="_blank" rel="noopener noreferrer" class="drive-link-row">
-                <div class="link-name-wrap">
-                  <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
-                  <span class="drive-link-text" data-i18n="p_c2_10">بطاقات عمل (Business Cards)</span>
-                </div>
-                <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </a>
-
-              <a href="https://drive.google.com/drive/folders/1HfGj03zavTfJ8JHVt3lsXodQC_QvQaCr" target="_blank" rel="noopener noreferrer" class="drive-link-row">
-                <div class="link-name-wrap">
-                  <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
-                  <span class="drive-link-text" data-i18n="p_c2_11">مقدمة ونهاية تقرير إعلاني</span>
-                </div>
-                <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </a>
-
-              <a href="https://drive.google.com/drive/folders/1LIGvjWsdfyVICH_PwKhgy62gRsuH64os" target="_blank" rel="noopener noreferrer" class="drive-link-row">
-                <div class="link-name-wrap">
-                  <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
-                  <span class="drive-link-text" data-i18n="p_c2_12">فيديو كليب أغنية مهما خدتني المدن</span>
-                </div>
-                <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </a>
-
-              <a href="https://drive.google.com/drive/folders/1_In7UCdfq7ozzyEJEni9cn4ZzsnKTn7K" target="_blank" rel="noopener noreferrer" class="drive-link-row">
-                <div class="link-name-wrap">
-                  <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
-                  <span class="drive-link-text" data-i18n="p_c2_13">FUNNY TOYS</span>
-                </div>
-                <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </a>
-
-              <a href="https://drive.google.com/drive/folders/1EoEg0az6z-f9rmkSdpRYC7ATnW8bRa2x" target="_blank" rel="noopener noreferrer" class="drive-link-row">
-                <div class="link-name-wrap">
-                  <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
-                  <span class="drive-link-text" data-i18n="p_c2_14">فيديو متنوع</span>
-                </div>
-                <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </a>
-            </div>
-          </div>
-
-          <!-- COLUMN 3: Sitt El Beit Automation & Management System (24/7) -->
-          <div class="projects-column-card sitt-elbeit-card">
-            
-            <!-- Channel Logo in Elegant Circular Frame -->
-            <div class="sitt-logo-wrapper">
-              <div class="sitt-logo-circle">
-                <img src="assets/logos/sitt-elbeit.png.jpeg" alt="لوجو قناة ستّ البيت" class="sitt-logo-img">
-              </div>
-            </div>
-
-            <!-- Title & Subtitle -->
-            <div class="sitt-card-headings">
-              <h3 class="col-card-title text-center" data-i18n="col3_title">نظام أتمتة وإدارة قناة ستُّ البيت</h3>
-              <p class="col-card-subtitle text-center" data-i18n="col3_subtitle">منظومة تشغيل وتوزيع رقمي 24/7</p>
-            </div>
-
-            <!-- Concise Description -->
-            <p class="sitt-card-desc" data-i18n="col3_desc">
-              مشروع تطبيقي متكامل لإدارة ونشر المحتوى وتنظيم الطلبات والردود عبر مسارات عمل مؤتمتة (n8n Workflows) تعمل بنظام استجابة فوري على مدار 24 ساعة / 7 أيام في الأسبوع.
-            </p>
-
-            <!-- Channel Platform Buttons -->
-            <div class="sitt-platform-buttons">
+                      <div class="drive-links-list drive-links-scrollable">
               
-              <!-- Telegram -->
-              <a href="https://t.me/setelbett" target="_blank" rel="noopener noreferrer" class="sitt-btn sitt-btn-telegram">
-                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.295-.6.295-.002 0-.003 0-.005 0l.213-3.054 5.56-5.022c.24-.213-.054-.334-.373-.121l-6.869 4.326-2.96-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.538-.196 1.006.128.832.941z"/></svg>
-                <span data-i18n="col3_btn_telegram">تليجرام</span>
-              </a>
 
-              <!-- Facebook -->
-              <a href="https://www.facebook.com/share/1ceUsa1Vz2/" target="_blank" rel="noopener noreferrer" class="sitt-btn sitt-btn-facebook">
-                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M9 8H6v4h3v12h5V12h3.642L18 8h-4V6.333C14 5.374 14.5 5 15.6 5H18V0h-3.808C10.595 0 9 1.583 9 4.615V8z"/></svg>
-                <span data-i18n="col3_btn_facebook">فيسبوك</span>
-              </a>
+                        <a href="https://drive.google.com/drive/folders/1GSt8LO3epMTZSEe21pancNqOMEZAB-_n" target="_blank" rel="noopener noreferrer" class="drive-link-row">
+                          <div class="link-name-wrap">
+                            <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+                            <span class="drive-link-text" data-i18n="p_c2_2">كتالوجات منتجات (Catalog)</span>
+                          </div>
+                          <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
 
-              <!-- TikTok -->
-              <a href="https://www.tiktok.com/@.set.elbeit8" target="_blank" rel="noopener noreferrer" class="sitt-btn sitt-btn-tiktok">
-                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
-                <span data-i18n="col3_btn_tiktok">تيك توك</span>
-              </a>
+                        <a href="https://drive.google.com/drive/folders/1Pryd0CIJAere8SAyExp6hFVaPKcXkWzu" target="_blank" rel="noopener noreferrer" class="drive-link-row">
+                          <div class="link-name-wrap">
+                            <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+                            <span class="drive-link-text" data-i18n="p_c2_3">حملات إعلانية (Advertising Campaign)</span>
+                          </div>
+                          <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
 
-              <!-- Instagram -->
-              <a href="https://www.instagram.com/setelbeit10/" target="_blank" rel="noopener noreferrer" class="sitt-btn sitt-btn-instagram">
-                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-                <span data-i18n="col3_btn_instagram">إنستجرام</span>
-              </a>
+                        <a href="https://drive.google.com/drive/folders/1QAGpmyoZ-xYj3bQ5IUgyPHCb-5_EsCn8" target="_blank" rel="noopener noreferrer" class="drive-link-row">
+                          <div class="link-name-wrap">
+                            <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+                            <span class="drive-link-text" data-i18n="p_c2_4">عروض تقديمية (Presentations)</span>
+                          </div>
+                          <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
 
-              <!-- Drive Showcase -->
-              <a href="https://drive.google.com/drive/folders/1P3wzqaN62TVJq2CiDHWXRYF1Zrjvr37N" target="_blank" rel="noopener noreferrer" class="sitt-btn sitt-btn-drive">
-                <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z"/></svg>
-                <span data-i18n="col3_btn_drive">معرض أعمال القناة (Drive)</span>
-              </a>
+                        <a href="https://drive.google.com/drive/folders/1dK2y0SZ8n4rhZ-qS6Rk-XCdDHBx2E8Cd" target="_blank" rel="noopener noreferrer" class="drive-link-row">
+                          <div class="link-name-wrap">
+                            <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+                            <span class="drive-link-text" data-i18n="p_c2_5">محتوى قناة يوتيوب (YouTube Content)</span>
+                          </div>
+                          <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
 
-              <!-- Email -->
-              <a href="mailto:setelbeithome@gmail.com" class="sitt-btn sitt-btn-email">
-                <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-                <span class="email-text">setelbeithome@gmail.com</span>
-              </a>
+                        <a href="https://drive.google.com/drive/folders/1nZo2y5BFHT1ZkVO_yClO1H1n5--Zp6eo" target="_blank" rel="noopener noreferrer" class="drive-link-row">
+                          <div class="link-name-wrap">
+                            <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+                            <span class="drive-link-text" data-i18n="p_c2_6">كرتون وموشن جرافيك (Cartoon)</span>
+                          </div>
+                          <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
+
+                        <a href="https://drive.google.com/drive/folders/12Xe860HnuFM1YCiccZfSXQrDY283WdcL" target="_blank" rel="noopener noreferrer" class="drive-link-row">
+                          <div class="link-name-wrap">
+                            <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+                            <span class="drive-link-text" data-i18n="p_c2_7">انترو وهوية قناة ست البيت</span>
+                          </div>
+                          <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
+
+                        <a href="https://drive.google.com/drive/folders/1d-Ce5aHexXCm62smFxg78NPO_7XtAmdT" target="_blank" rel="noopener noreferrer" class="drive-link-row">
+                          <div class="link-name-wrap">
+                            <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+                            <span class="drive-link-text" data-i18n="p_c2_8">إعلانات تأجير سيارات (Rent a Car)</span>
+                          </div>
+                          <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
+
+                        <a href="https://drive.google.com/drive/folders/1PEmG8rqjAz2aeY4aF-c6C7eMOfaqbLhA" target="_blank" rel="noopener noreferrer" class="drive-link-row">
+                          <div class="link-name-wrap">
+                            <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+                            <span class="drive-link-text" data-i18n="p_c2_9">دريم سات (Dream Sat)</span>
+                          </div>
+                          <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
+
+                        <a href="https://drive.google.com/drive/folders/1LLyTeujOBPSyxGBFt2k1o9k9jgFpcufL" target="_blank" rel="noopener noreferrer" class="drive-link-row">
+                          <div class="link-name-wrap">
+                            <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+                            <span class="drive-link-text" data-i18n="p_c2_10">بطاقات عمل (Business Cards)</span>
+                          </div>
+                          <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
+
+                        <a href="https://drive.google.com/drive/folders/1HfGj03zavTfJ8JHVt3lsXodQC_QvQaCr" target="_blank" rel="noopener noreferrer" class="drive-link-row">
+                          <div class="link-name-wrap">
+                            <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+                            <span class="drive-link-text" data-i18n="p_c2_11">مقدمة ونهاية تقرير إعلاني</span>
+                          </div>
+                          <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
+
+                        <a href="https://drive.google.com/drive/folders/1LIGvjWsdfyVICH_PwKhgy62gRsuH64os" target="_blank" rel="noopener noreferrer" class="drive-link-row">
+                          <div class="link-name-wrap">
+                            <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+                            <span class="drive-link-text" data-i18n="p_c2_12">فيديو كليب أغنية مهما خدتني المدن</span>
+                          </div>
+                          <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
+
+                        <a href="https://drive.google.com/drive/folders/1_In7UCdfq7ozzyEJEni9cn4ZzsnKTn7K" target="_blank" rel="noopener noreferrer" class="drive-link-row">
+                          <div class="link-name-wrap">
+                            <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+                            <span class="drive-link-text" data-i18n="p_c2_13">FUNNY TOYS</span>
+                          </div>
+                          <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
+
+                        <a href="https://drive.google.com/drive/folders/1EoEg0az6z-f9rmkSdpRYC7ATnW8bRa2x" target="_blank" rel="noopener noreferrer" class="drive-link-row">
+                          <div class="link-name-wrap">
+                            <svg class="drive-folder-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+                            <span class="drive-link-text" data-i18n="p_c2_14">فيديو متنوع</span>
+                          </div>
+                          <svg class="link-arrow-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
+                      </div>
+                    </div>
+
+          <!-- ست البيت -->
+                  </div>
+
+<div class="projects-column-card sitt-elbeit-card sitt-wide">
+
+            <div class="sitt-wide-grid">
+
+              <div class="sitt-wide-info">
+                <div class="sitt-logo-wrapper">
+                  <div class="sitt-logo-circle">
+                    <img src="assets/logos/sitt-elbeit.png.jpeg" alt="ست البيت Pro10" class="sitt-logo-img">
+                  </div>
+                </div>
+
+                <div class="sitt-brand-row"><span class="sitt-brand">ست البيت <span>Pro10</span></span></div>
+
+                <h3 class="col-card-title">ست البيت — نظام تشغيل متجر بفريق من وكلاء الذكاء الاصطناعي</h3>
+                <p class="sitt-wide-sub">خمسة أدوار، مسار واحد، من صورة المنتج لحد العميل</p>
+                <p class="sitt-card-desc">
+                  متجر متعدد الأقسام للمفروشات ومستلزمات البيت، اللي بيديره مش فريق بشري لكن فريق من وكلاء الذكاء الاصطناعي: واحد للتسعير والنشر، وواحد للسوشيال ميديا، وواحد لخدمة العملاء، وقائد فريق بيراقب ويصلّح.
+                </p>
+              </div>
+
+              <div class="sitt-wide-roles">
+                <p class="sitt-roles-title">النظام مبني على تقسيم واضح للأدوار، كل وكيل بيعرف شغله وبيسلّم للي بعده.</p>
+                <ul class="sitt-roles-list">
+                  <li><strong>هايدي — المخزن والتكويد.</strong> بتستقبل صور المنتج، تكوّد المنتج، تسجّله في الشيتات، تحسب السعر من سعر التاجر ونسبة الربح، تكتب الكابشن، تنشر على المتجر وقناة تليجرام، وتبعت إيصال بالعملية كاملة بعد ما النشر يخلص.</li>
+                  <li><strong>كوكو — السوشيال ميديا.</strong> بتستلم المنتج جاهز من هايدي، تنشره على فيسبوك وإنستجرام، وتبعت كابشن تيك توك.</li>
+                  <li><strong>كيمو — خدمة العملاء.</strong> بترد على استفسارات العملاء وطلباتهم، وتوجّههم للمتجر.</li>
+                  <li><strong>السيد زيزو — الصور.</strong> بيعدّل صور المنتجات ويحط اللوجو ويرسلها لهايدي جاهزة.</li>
+                  <li><strong>حماده — قائد الفريق.</strong> بيراقب الموظفين، يعالج الأخطاء، ويحل المشاكل قبل ما توصل للعميل.</li>
+                </ul>
+              </div>
 
             </div>
 
-          </div>
+            <div class="sitt-data">
+              <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10a2 2 0 002 2h12a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H6a2 2 0 00-2 2z"/></svg>
+              <p>كل البيانات في Google Sheets — المنتجات، التجار، الأقسام، الطلبات — مع مراجعة يومية بتقارن أسعار المتجر بالشيت وتنبّه لو فيه فرق.</p>
+            </div>
+
+            <div class="sitt-platform-buttons sitt-links-row">
+              <a href="https://www.setelbeit.store" target="_blank" rel="noopener noreferrer" class="sitt-btn"><svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg><span>المتجر</span></a>
+              <a href="https://t.me/setbett" target="_blank" rel="noopener noreferrer" class="sitt-btn"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.295-.6.295-.002 0-.003 0-.005 0l.213-3.054 5.56-5.022c.24-.213-.054-.334-.373-.121l-6.869 4.326-2.96-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.538-.196 1.006.128.832.941z"/></svg><span>تليجرام</span></a>
+              <a href="https://www.facebook.com/1011893942015731" target="_blank" rel="noopener noreferrer" class="sitt-btn"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M9 8H6v4h3v12h5V12h3.642L18 8h-4V6.333C14 5.374 14.5 5 15.6 5H18V0h-3.808C10.595 0 9 1.583 9 4.615V8z"/></svg><span>فيسبوك</span></a>
+              <a href="https://www.tiktok.com/@setelbet10" target="_blank" rel="noopener noreferrer" class="sitt-btn"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg><span>تيك توك</span></a>
+              <a href="https://www.instagram.com/setelbeit10" target="_blank" rel="noopener noreferrer" class="sitt-btn"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg><span>إنستجرام</span></a>
+              <a href="https://drive.google.com/drive/folders/1P3wzqaN62TVJq2CiDHWXRYF1Zrjvr37N" target="_blank" rel="noopener noreferrer" class="sitt-btn sitt-btn-drive"><svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z"/></svg><span>عناصر وصور القناة</span></a>
+              <a href="https://t.me/setelbeit_orders_bot" target="_blank" rel="noopener noreferrer" class="sitt-btn sitt-btn-bot"><svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16h6M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg><span>بوت خدمة العملاء</span></a>
+              <a href="mailto:setelbeithome@gmail.com" class="sitt-btn sitt-btn-email"><svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg><span class="email-text">setelbeithome@gmail.com</span></a>
+            </div>
+
+          
 
         </div>
 
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         معرض الأعمال الشامل -> Linkaaty
+         =================================================================== -->
+    <section class="gallery-banner-section">
+      <div class="container">
+        <div class="gallery-banner reveal-fade-up">
+          <div class="gallery-banner-text">
+            <h3 class="gallery-banner-title">معرض الأعمال الشامل</h3>
+            <p class="gallery-banner-desc">
+              كل الأعمال في مكان واحد على لينكاتي — تصاميم، فيديوهات، كتالوجات، وحملات.
+            </p>
+          </div>
+          <a href="https://linkaaty.com/essam-hashem" target="_blank" rel="noopener noreferrer" class="btn-banner">
+            <span>كل أعمالي على لينكاتي</span>
+            <svg width="17" height="17" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+          </a>
+        </div>
       </div>
     </section>
 

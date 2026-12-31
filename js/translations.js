@@ -166,7 +166,7 @@ window.TRANSLATIONS = {
     contact_linkedin_lbl: "LinkedIn",
     contact_snapchat_lbl: "Snapchat",
     contact_email_lbl: "essamhashem1000@gmail.com",
-    contact_linkaaty_lbl: "معرض الأعمال (لينكاتي)",
+    contact_linkaaty_lbl: "معرض أعمال",
     footer_rights: "© 2026 عصام هاشم — جميع الحقوق محفوظة",
     footer_back_top: "العودة للأعلى"
   },
@@ -333,7 +333,7 @@ window.TRANSLATIONS = {
     contact_linkedin_lbl: "LinkedIn",
     contact_snapchat_lbl: "Snapchat",
     contact_email_lbl: "essamhashem1000@gmail.com",
-    contact_linkaaty_lbl: "Portfolio (Linkaaty)",
+    contact_linkaaty_lbl: "Portfolio",
     footer_rights: "© 2026 Essam Hashem — All Rights Reserved",
     footer_back_top: "Back to Top"
   }
